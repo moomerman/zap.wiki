@@ -12,6 +12,6 @@ To create symbolic links via powershell (requires admin)
 New-Item -path ~\.zap\mysite.test -itemType SymbolicLink -target ~\Workspace\mysite
 ```
 
-## Credit
+## References
 
 https://thomas-leister.de/en/how-to-import-ca-root-certificate/
