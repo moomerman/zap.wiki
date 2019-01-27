@@ -40,6 +40,23 @@ do
 done
 ```
 
+## Setting up the DNS resolver
+
+This is specific to systems running `systemd-resolved` - which the latest Ubuntu releases use by default
+
+First we need permission to open low ports and then specify the correct bind address for the DNS resolver
+```
+sudo setcap 'cap_net_bind_service=+ep' zapd
+./zapd -dns 127.0.0.54:53
+```
+
+Next we need to tell `systemd-resolved` to use our DNS resolver
+
+```
+# /etc/systemd/resolved.conf
+DNS=127.0.0.54
+```
+
 ## Credit
 
 https://thomas-leister.de/en/how-to-import-ca-root-certificate/
