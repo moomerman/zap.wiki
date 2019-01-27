@@ -6,3 +6,6 @@
 * Select `Install certificate` => `Local machine` and browse the certificate store
 * Install the certificate into `Trusted Root Certification Authorities`
 
+## Credit
+
+https://thomas-leister.de/en/how-to-import-ca-root-certificate/
