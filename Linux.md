@@ -2,7 +2,7 @@
 
 ## Trust the zap CA certificate
 
-```sh
+```
 sudo mkdir /usr/local/share/ca-certificates/extra
 sudo cp ~/.zap/ssl/cert.pem /usr/local/share/ca-certificates/extra/zap.crt
 sudo update-ca-certificates
@@ -16,7 +16,7 @@ sudo apt install libnss3-tools
 
 Create a script with the following and run it:
 
-```
+```sh
 certfile="~/.zap/ssl/cert.pem"
 certname="zap CA"
 
