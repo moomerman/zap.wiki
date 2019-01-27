@@ -1,5 +1,3 @@
-# Linux
-
 ## Trust the zap CA certificate
 
 ```
