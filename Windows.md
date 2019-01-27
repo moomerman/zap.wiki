@@ -1,5 +1,3 @@
-# Windows
-
 ## Trust the zap CA certificate
 
 * Change your certificate's file name extension from `.pem` to `.crt` and open the file (this opens a dialog)
