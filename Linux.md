@@ -14,6 +14,8 @@ This works for system utilities like curl and get. To support Firefox, Chrome et
 sudo apt install libnss3-tools
 ```
 
+Create a script with the following and run it:
+
 ```
 certfile="~/.zap/ssl/cert.pem"
 certname="zap CA"
