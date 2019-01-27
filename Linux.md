@@ -2,7 +2,7 @@
 
 ## Trust the zap CA certificate
 
-```
+```sh
 sudo mkdir /usr/local/share/ca-certificates/extra
 sudo cp ~/.zap/ssl/cert.pem /usr/local/share/ca-certificates/extra/zap.crt
 sudo update-ca-certificates
