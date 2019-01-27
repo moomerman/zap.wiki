@@ -57,6 +57,6 @@ Next we need to tell `systemd-resolved` to use our DNS resolver
 DNS=127.0.0.54
 ```
 
-## Credit
+## References
 
 https://thomas-leister.de/en/how-to-import-ca-root-certificate/
